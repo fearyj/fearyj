@@ -1,7 +1,7 @@
-# 👋 Hi, I’m [Your Name]
+# 👋 Hi, I’m Ken
 
 🚀 **HPC Performance Engineer | AI Systems Builder | Cybersecurity Engineer**  
-🎓 Final-Year CS Student | National Supercomputing & AI Competition Finalist
+🎓 Final-Year CS Student @ Nanyang Technological University Singapore
 
 I work at the intersection of **high-performance computing, AI infrastructure, and security engineering** — optimizing large-scale systems, profiling real workloads, and building automation that actually survives production environments.
 
