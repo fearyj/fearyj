@@ -11,7 +11,7 @@ I work at the intersection of **high-performance computing, AI infrastructure, a
 
 ### 🧮 High-Performance Computing & Performance Engineering
 - Performance analysis and optimization of **GROMACS, NWChem, SeisSol, SST**
-- CPU/GPU benchmarking on **A100, H100, H200, V100** and AMD EPYC / Intel platforms
+- CPU/GPU benchmarking on **V100, A100, L40S, H100, H200** and AMD EPYC / Intel platforms
 - Multi-node **MPI scaling**, energy efficiency analysis (Intel RAPL), and IO benchmarking
 - Profiling with **Arm Forge (MAP/DDT), IPM, NVIDIA Nsight Systems**
 - Ran and optimized workloads on **NSCC Aspire2A/2A+, NCI Gadi, PSC Bridge2**
