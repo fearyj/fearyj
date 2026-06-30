@@ -34,7 +34,8 @@ I work at the intersection of **high-performance computing, AI infrastructure, a
 
 - 🥈 **2nd Overall & Best AI Performance** — 7th APAC HPC-AI Competition  
 - 🥉 **3rd Overall** — 8th APAC HPC-AI Competition  
-- 🏅 **Top 3 (Performance Categories)** — ISC25 Student Cluster Competition  
+- 🏅 **Top 4 Overall** - ISC25 Student Cluster Competition
+- 🏅 **Top 4 Overall** - SC25 Student Cluster Competition
 - 🎖 **Top 10 Finalist** — TechFest 2025  
 
 ---
